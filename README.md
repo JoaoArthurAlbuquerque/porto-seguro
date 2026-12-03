@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./PortoSeguro%20_%20Logo.png" alt="Porto Seguro · Gestão Ocupacional" width="1000">
+  <img src="./PortoSeguro%20_%20Logo.png" alt="Porto Seguro · Gestão Ocupacional" width="700">
 </p>
 
 # Porto Seguro · Gestão Ocupacional
