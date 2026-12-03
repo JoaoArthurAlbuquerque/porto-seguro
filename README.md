@@ -23,7 +23,7 @@ Sistema moderno, intuitivo e responsivo para gestão preventiva de Saúde e Segu
 
 ---
 
-## 🌟 Visão Geral
+## Visão Geral
 
 O **Porto Seguro · Gestão Ocupacional** é uma aplicação web no modelo **Single Page Application (SPA)** desenvolvida em **Vanilla JavaScript (ES Modules), HTML5 e CSS3 modular**, projetada para substituir planilhas fragmentadas por um painel centralizado, responsivo e de alta legibilidade.
 
@@ -31,7 +31,7 @@ O sistema permite a equipes de RH, SESMT e clínicas ocupacionais controlar pron
 
 ---
 
-## 🚀 Funcionalidades Principais
+## Funcionalidades Principais
 
 ### 1. Dashboard Executivo & Monitoramento em Tempo Real
 
@@ -76,7 +76,7 @@ O sistema permite a equipes de RH, SESMT e clínicas ocupacionais controlar pron
 
 ---
 
-## 🛠️ Arquitetura & Engenharia de Frontend
+## Arquitetura & Engenharia de Frontend
 
 A aplicação foi estruturada sem frameworks ou etapas de build, mantendo separação clara de responsabilidades:
 
@@ -91,7 +91,7 @@ A aplicação foi estruturada sem frameworks ou etapas de build, mantendo separa
 
 ---
 
-## 🎨 Design System & UI/UX Responsivo
+## Design System & UI/UX Responsivo
 
 Baseado nos princípios de **Soft UI / Flat 2.0**, com escala fluida (`clamp()`) que se adapta continuamente de `320px` a `1640px`:
 
@@ -121,7 +121,7 @@ Projetada segundo as diretrizes da **Apple Human Interface Guidelines** e do **G
 
 ---
 
-## 📁 Estrutura de Arquivos
+## Estrutura de Arquivos
 
 ```text
 porto-seguro/
@@ -150,7 +150,7 @@ porto-seguro/
 
 ---
 
-## 💾 Armazenamento e Persistência (Local-First)
+## Armazenamento e Persistência (Local-First)
 
 1. **LocalStorage (`localStorage`):**
    - Armazena listas de trabalhadores e exames em JSON com fallback automático para memória caso o navegador restrinja armazenamento local.
@@ -161,7 +161,7 @@ porto-seguro/
 
 ---
 
-## 💻 Como Executar o Projeto
+## Como Executar o Projeto
 
 > **Importante:** Como o projeto utiliza **JavaScript ES Modules nativos** (`<script type="module">`), os navegadores bloqueiam o carregamento modular quando o `index.html` é aberto diretamente pelo sistema de arquivos (`file://`). Execute sempre através de um servidor HTTP local:
 
@@ -185,7 +185,7 @@ npx serve .
 
 ---
 
-## ⚖️ Regras de Negócio e Cálculos de Validade
+## Regras de Negócio e Cálculos de Validade
 
 - **Válido / Em dia (`validos`):** Data de vencimento superior a **30 dias** a partir da data atual.
 - **A vencer / Alerta (`alerta`):** Data de vencimento dentro dos próximos **30 dias** (`0 <= dias <= 30`).
@@ -194,7 +194,7 @@ npx serve .
 
 ---
 
-## ♿ Acessibilidade e Boas Práticas
+## Acessibilidade e Boas Práticas
 
 - **Contraste & Foco Visível:** Atendimento aos critérios WCAG 2.1 AA e anéis de foco (`:focus-visible`) em todos os controles interativos.
 - **Validação Acessível:** Atributos `aria-invalid`, mensagens de erro vinculadas por campo (`[data-err-for]`) e foco automático no primeiro campo inválido.
