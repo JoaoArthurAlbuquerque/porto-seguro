@@ -8,7 +8,7 @@ Sistema moderno, intuitivo e responsivo para gestão preventiva de Saúde e Segu
 
 ---
 
-## 📋 Sumário
+## Sumário
 
 - [Visão Geral](#-visão-geral)
 - [Funcionalidades Principais](#-funcionalidades-principais)
